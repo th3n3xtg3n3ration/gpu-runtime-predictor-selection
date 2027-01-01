@@ -139,7 +139,7 @@ The hypotheses were written down after the exploration and before the confirmati
 
 ## Relation to the thesis
 
-The study grew out of the first author's [MSc thesis](https://github.com/th3n3xtg3n3ration/alibaba-gpu-cluster-runtime-prediction-and-scheduling). The Alibaba predictors here come from a corrected version of the thesis pipeline, and the simulated cluster and loads differ, so the numbers in the two repositories are not the same. The Helios experiments, the two scores and the comparison of metrics are new.
+The study grew out of the first author's [MSc thesis](https://github.com/th3n3xtg3n3ration/alibaba-gpu-cluster-runtime-prediction-and-scheduling), submitted to Yeditepe University in September 2026 (YÖK National Thesis Center, Thesis No. 1043622). The Alibaba predictors here come from a corrected version of the thesis pipeline, and the simulated cluster and loads differ, so the numbers in the two repositories are not the same. The Helios experiments, the two scores and the comparison of metrics are new.
 
 ## Citation
 
