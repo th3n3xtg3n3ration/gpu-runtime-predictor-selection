@@ -1,0 +1,31 @@
+\begin{table*}[!tbp]
+\centering\footnotesize
+\caption{Exploration workloads at moderate load. Alignment is the rank correlation between a metric and the JCT reduction across the learned predictors. Selection loss is the JCT reduction given up by deploying the predictor that the metric ranks first. The best value in each column is in bold}
+\label{tab:explore}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & Alibaba & Venus & Uranus & Saturn & Earth & Earth without top user \\
+\midrule
+\multicolumn{7}{l}{\emph{Alignment}} \\
+MAE & 0.14 & 0.26 & $-$0.52 & $-$0.03 & $-$0.02 & 0.01 \\
+RMSE & 0.51 & 0.35 & $-$0.18 & 0.56 & 0.21 & 0.42 \\
+Log-MAE & 0.35 & 0.41 & $-$0.28 & 0.08 & 0.11 & 0.05 \\
+MAPE & 0.06 & 0.13 & $-$0.59 & $-$0.02 & 0.01 & $-$0.01 \\
+Pearson & 0.51 & 0.50 & 0.44 & 0.59 & 0.38 & 0.27 \\
+Spearman & \textbf{0.58} & 0.42 & 0.01 & 0.35 & $-$0.08 & 0.66 \\
+Kendall & \textbf{0.58} & 0.41 & $-$0.01 & 0.34 & $-$0.09 & 0.65 \\
+SPT score & 0.54 & 0.48 & 0.39 & 0.55 & 0.49 & 0.41 \\
+GPU-weighted score & \textbf{0.58} & \textbf{0.66} & \textbf{0.76} & \textbf{0.86} & \textbf{0.67} & \textbf{0.75} \\
+\midrule \multicolumn{7}{l}{\emph{Selection loss (percentage points)}} \\
+MAE & 2.6 & 18.7 & 10.5 & 7.6 & \textbf{0.8} & 56.2 \\
+RMSE & \textbf{1.1} & 15.6 & \textbf{1.5} & 10.5 & 2.4 & 11.4 \\
+Log-MAE & 2.6 & 15.5 & 7.9 & 7.6 & 2.4 & 26.1 \\
+MAPE & 15.6 & 18.7 & 10.5 & 7.6 & 10.5 & 56.2 \\
+Pearson & \textbf{1.1} & 15.6 & 10.5 & \textbf{1.1} & \textbf{0.8} & 6.2 \\
+Spearman & \textbf{1.1} & 21.6 & 9.6 & \textbf{1.1} & 1.0 & 6.2 \\
+Kendall & \textbf{1.1} & 21.6 & 9.6 & \textbf{1.1} & 1.0 & 6.2 \\
+SPT score & \textbf{1.1} & 21.6 & 15.2 & \textbf{1.1} & 1.0 & \textbf{0.3} \\
+GPU-weighted score & \textbf{1.1} & \textbf{0.0} & 7.9 & \textbf{1.1} & 1.0 & \textbf{0.3} \\
+\bottomrule
+\end{tabular}
+\end{table*}

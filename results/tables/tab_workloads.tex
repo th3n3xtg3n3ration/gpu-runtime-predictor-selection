@@ -1,0 +1,31 @@
+\begin{table*}[!tbp]
+\centering\footnotesize\setlength{\tabcolsep}{4.5pt}
+\caption{The workloads. All figures describe the test jobs. Natural load is the offered GPU load on 256 GPUs before the arrivals are rescaled. Predictors is the number of learned predictors that are not constant}
+\label{tab:workloads}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & & Span & Median & 99th pct. & Runtime in & Jobs of & Jobs with & Natural & \\
+Workload & Jobs & (h) & (s) & (s) & top 1\% (\%) & top user (\%) & $>$1 GPU (\%) & load & Predictors \\
+\midrule
+Alibaba PAI & 16,437 & 38 & 731 & 68,143 & 19 & 19 & 3 & 2.07 & 18 \\
+\midrule \multicolumn{10}{l}{\emph{Helios, exploration month}} \\
+Venus, June & 2,875 & 119 & 172 & 164,816 & 39 & 11 & 47 & 0.99 & 18 \\
+Uranus, June & 9,822 & 175 & 394 & 174,352 & 29 & 22 & 31 & 2.01 & 18 \\
+Saturn, June & 12,623 & 130 & 197 & 117,230 & 35 & 16 & 52 & 3.00 & 18 \\
+Earth, June & 17,016 & 133 & 202 & 42,765 & 84 & 91 & 5 & 0.78 & 17 \\
+\midrule \multicolumn{10}{l}{\emph{Helios, confirmation months}} \\
+Venus, May & 3,191 & 147 & 224 & 306,972 & 48 & 8 & 33 & 1.05 & 17 \\
+Uranus, May & 8,437 & 133 & 319 & 127,365 & 46 & 15 & 38 & 1.90 & 18 \\
+Saturn, May & 13,100 & 159 & 165 & 155,013 & 44 & 11 & 61 & 2.90 & 17 \\
+Earth, May & 12,427 & 106 & 221 & 31,739 & 78 & 89 & 4 & 0.75 & 18 \\
+Venus, July & 4,095 & 178 & 216 & 283,362 & 40 & 11 & 39 & 1.21 & 17 \\
+Uranus, July & 11,184 & 199 & 237 & 102,987 & 36 & 19 & 28 & 1.58 & 18 \\
+Saturn, July & 25,696 & 220 & 275 & 147,733 & 64 & 21 & 35 & 3.29 & 17 \\
+Earth, July & 18,962 & 206 & 219 & 64,787 & 45 & 40 & 11 & 1.30 & 18 \\
+Venus, August & 4,050 & 136 & 102 & 390,630 & 51 & 18 & 46 & 1.86 & 18 \\
+Uranus, August & 12,644 & 248 & 468 & 231,332 & 35 & 23 & 30 & 2.12 & 18 \\
+Saturn, August & 22,555 & 148 & 832 & 108,292 & 49 & 50 & 24 & 2.12 & 18 \\
+Earth, August & 11,638 & 148 & 273 & 168,051 & 48 & 69 & 10 & 1.81 & 18 \\
+\bottomrule
+\end{tabular}
+\end{table*}

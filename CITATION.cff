@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite this repository. The reference of the article will be added when it is published."
+type: software
+title: "How to Choose a Runtime Predictor for Shortest-Job-First Scheduling in GPU Clusters: code and results"
+abstract: "Code, predictions and results of a study that compares nine metrics for choosing a runtime predictor for shortest-job-first scheduling, on the Alibaba PAI and Helios traces."
+authors:
+  - family-names: "Çelebi"
+    given-names: "Hasan Uğur"
+    affiliation: "Yeditepe University"
+  - family-names: "Demir"
+    given-names: "Onur"
+    affiliation: "Yeditepe University"
+license: MIT
+repository-code: "https://github.com/th3n3xtg3n3ration/gpu-runtime-predictor-selection"
+keywords:
+  - GPU cluster scheduling
+  - runtime prediction
+  - shortest job first
+  - evaluation metrics
+  - discrete-event simulation

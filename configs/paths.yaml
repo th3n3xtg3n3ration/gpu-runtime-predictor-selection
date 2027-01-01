@@ -1,0 +1,4 @@
+# Data paths, relative to the repository root.
+data:
+  raw_data_dir: "data/alibaba_cluster_trace/"
+  main_sample_file: "pai_job_no_estimate_100K.csv"

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Unpacked Helios trace
+data/helios/data/
+
+# Checkpoints of hyperparameter searches
+results/checkpoints/
+
+# System and editor files
+.DS_Store
+.vscode/
+.idea/
+*.log

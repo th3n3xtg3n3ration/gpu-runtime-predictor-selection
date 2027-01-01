@@ -1,0 +1,37 @@
+\begin{table*}[!tbp]
+\centering\footnotesize
+\caption{Every confirmation workload at moderate load. The best value in each row is in bold}
+\label{tab:confirmall}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Workload & MAE & RMSE & Log-MAE & MAPE & Pearson & Spearman & Kendall & SPT & GPU-weighted \\
+\midrule
+\multicolumn{10}{l}{\emph{Alignment}} \\
+Venus, May & 0.07 & 0.31 & 0.26 & $-$0.06 & 0.40 & 0.00 & 0.03 & 0.44 & \textbf{0.71} \\
+Uranus, May & $-$0.08 & 0.00 & 0.23 & $-$0.24 & 0.85 & 0.05 & 0.05 & 0.82 & \textbf{0.86} \\
+Saturn, May & 0.18 & 0.60 & 0.58 & 0.20 & 0.84 & 0.38 & 0.39 & 0.87 & \textbf{0.97} \\
+Earth, May & 0.26 & 0.31 & 0.29 & $-$0.04 & 0.46 & 0.04 & 0.03 & 0.76 & \textbf{0.81} \\
+Venus, July & 0.45 & 0.32 & 0.50 & 0.26 & 0.74 & 0.59 & 0.59 & 0.67 & \textbf{0.91} \\
+Uranus, July & $-$0.12 & 0.55 & $-$0.07 & $-$0.21 & 0.69 & 0.44 & 0.46 & 0.71 & \textbf{0.88} \\
+Saturn, July & $-$0.60 & \textbf{0.86} & 0.22 & $-$0.78 & 0.84 & $-$0.12 & $-$0.12 & 0.76 & 0.74 \\
+Earth, July & $-$0.18 & 0.51 & 0.34 & $-$0.38 & 0.52 & 0.10 & 0.12 & 0.52 & \textbf{0.82} \\
+Venus, August & 0.25 & 0.59 & 0.41 & 0.00 & 0.80 & 0.69 & 0.71 & 0.82 & \textbf{0.91} \\
+Uranus, August & $-$0.51 & 0.01 & $-$0.35 & $-$0.41 & 0.63 & 0.47 & 0.46 & 0.66 & \textbf{0.93} \\
+Saturn, August & 0.39 & 0.65 & 0.42 & $-$0.19 & 0.87 & $-$0.38 & $-$0.37 & 0.93 & \textbf{0.98} \\
+Earth, August & $-$0.32 & $-$0.13 & 0.15 & $-$0.36 & 0.53 & $-$0.03 & $-$0.03 & 0.64 & \textbf{0.78} \\
+\midrule \multicolumn{10}{l}{\emph{Selection loss (percentage points)}} \\
+Venus, May & 60.4 & \textbf{15.4} & 123.0 & 60.4 & \textbf{15.4} & 33.6 & 33.6 & \textbf{15.4} & \textbf{15.4} \\
+Uranus, May & 135.2 & \textbf{1.1} & 7.4 & 135.2 & \textbf{1.1} & \textbf{1.1} & \textbf{1.1} & 5.5 & \textbf{1.1} \\
+Saturn, May & 29.4 & 8.0 & 19.2 & 19.2 & 8.0 & 36.2 & 36.2 & \textbf{0.0} & \textbf{0.0} \\
+Earth, May & 7.7 & 8.8 & 5.3 & 8.8 & 8.8 & \textbf{0.7} & \textbf{0.7} & \textbf{0.7} & \textbf{0.7} \\
+Venus, July & 17.7 & 1.1 & \textbf{0.6} & 17.7 & \textbf{0.6} & 3.2 & 3.2 & \textbf{0.6} & \textbf{0.6} \\
+Uranus, July & 8.2 & 3.8 & 8.6 & 8.2 & \textbf{0.4} & 3.8 & 3.8 & 3.8 & 3.0 \\
+Saturn, July & 27.1 & \textbf{0.8} & 6.9 & 27.1 & \textbf{0.8} & 13.9 & 13.9 & \textbf{0.8} & \textbf{0.8} \\
+Earth, July & 8.7 & \textbf{3.1} & 8.7 & 74.6 & \textbf{3.1} & 19.8 & 19.8 & 3.2 & 3.2 \\
+Venus, August & 21.1 & \textbf{0.0} & 4.4 & 21.1 & 4.3 & 2.2 & \textbf{0.0} & 4.3 & 4.3 \\
+Uranus, August & 49.1 & \textbf{0.0} & 49.1 & 10.5 & 2.9 & 2.2 & 2.2 & 2.2 & 2.2 \\
+Saturn, August & 2.4 & 2.4 & \textbf{0.0} & 60.9 & 2.4 & \textbf{0.0} & \textbf{0.0} & \textbf{0.0} & 3.5 \\
+Earth, August & 6.3 & 9.4 & 6.3 & 6.3 & 5.4 & 49.2 & 49.2 & 5.5 & \textbf{0.7} \\
+\bottomrule
+\end{tabular}
+\end{table*}
