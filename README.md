@@ -2,7 +2,7 @@
 
 # Choosing a Runtime Predictor for GPU Cluster Scheduling
 
-**The predictor with the lowest error is often not the one that schedules best.**
+**Lower prediction error does not mean better scheduling.**
 
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch 2.11](https://img.shields.io/badge/PyTorch-2.11-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
