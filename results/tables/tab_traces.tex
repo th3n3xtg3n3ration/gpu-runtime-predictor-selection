@@ -1,0 +1,18 @@
+\begin{table*}[!tbp]
+\centering\footnotesize
+\caption{Alignment on the two traces at moderate load. Helios is the mean over all 16 workloads. In the lower part properties of the Helios jobs are changed toward Alibaba. The best value in each row is in bold}
+\label{tab:traces}
+\begin{tabular}{lrrrrrr}
+\toprule
+Jobs & MAE & RMSE & Pearson & Spearman & SPT score & GPU-weighted score \\
+\midrule
+Alibaba, one instance per job & 0.14 & 0.51 & 0.51 & \textbf{0.58} & 0.54 & \textbf{0.58} \\
+Alibaba, all instances & 0.06 & 0.40 & 0.37 & 0.46 & 0.44 & \textbf{0.92} \\
+Helios & $-$0.03 & 0.35 & 0.63 & 0.18 & 0.66 & \textbf{0.83} \\
+\midrule
+Helios, every job holds one GPU & $-$0.08 & 0.22 & 0.50 & 0.29 & \textbf{0.51} & \textbf{0.51} \\
+Helios, longest runtimes capped & 0.06 & 0.05 & 0.61 & 0.20 & 0.61 & \textbf{0.83} \\
+Helios, both changes & $-$0.02 & $-$0.02 & 0.69 & 0.34 & \textbf{0.71} & \textbf{0.71} \\
+\bottomrule
+\end{tabular}
+\end{table*}

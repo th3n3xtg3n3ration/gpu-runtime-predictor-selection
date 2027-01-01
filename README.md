@@ -25,7 +25,7 @@ This repository holds the code, predictions and results of the study
 
 Shared GPU clusters can finish jobs sooner on average by running the shortest job first. The scheduler does not know how long a job will take, so a model predicts it. Several models are usually available, and one of them has to be chosen.
 
-This study asks which metric should make that choice. It trains 18 predictors on each of 17 workloads from two production traces, schedules the same jobs with each predictor in a simulated cluster of 256 GPUs, and checks which metric ranks the predictors as the schedules do.
+This study asks which metric should make that choice. It trains up to 18 predictors on each of 17 workloads from two production traces, schedules the same jobs with each predictor in a simulated cluster of 256 GPUs, and checks which metric ranks the predictors as the schedules do.
 
 ```mermaid
 flowchart LR
@@ -42,7 +42,7 @@ flowchart LR
 
 On all 12 confirmation workloads, the predictor with the lowest mean absolute error was not the one that reduced completion time the most.
 
-The study proposes the **GPU-weighted score**. It asks how close the predicted order comes to the best order when the jobs wait in front of one server, and counts the GPUs that each job holds. It needs only the predictions, the true runtimes and the GPU requests, and no simulator.
+The study evaluates the **GPU-weighted score**. It asks how close the predicted order comes to the best order when the jobs wait in front of one server, and counts the GPUs that each job holds. It needs only the predictions, the true runtimes and the GPU requests, and no simulator.
 
 ```text
 score = (C_arrival - C_predicted) / (C_arrival - C_best)
@@ -134,7 +134,7 @@ The hypotheses were written down after the exploration and before the confirmati
 - **Simulation.** All results come from a simulator. Jobs are not preempted, and each job runs on one node. The absolute reductions should not be carried over to a real system.
 - **Load.** Arrival times are rescaled to reach a chosen load. Moderate load is the mean over offered loads of 1.2, 1.5 and 2.
 - **Predictors.** The models are tuned on Alibaba and not on Helios, and each is trained with one random seed. The study compares metrics, not model families.
-- **Load features.** Three features use the recorded runtimes of other jobs, which a real scheduler would not know. They were removed as a check on Alibaba only.
+- **Load features.** Three features use the recorded runtimes of other jobs, which a real scheduler would not know. They were removed, together with the submission time, as a check on Alibaba only.
 - **Generality.** The confirmation workloads come from four clusters of one operator in one year.
 
 ## Relation to the thesis

@@ -43,7 +43,9 @@ done
 | Supplement S1, hyperparameters | `configs/hyperparameters.json` |
 | Supplement S2, confirmation workloads under backlog | `results/confirmation_backlog.csv` |
 | Supplement S3, all instances placed | `results/all_instances.csv` |
+| Comparison of the two traces, table | `results/tables/tab_traces.tex`, from `results/exploration.csv`, `results/all_instances.csv` and `results/trace_changes.csv` |
 | Comparison of the two traces, supplement S5 | `results/trace_traits.csv`, `results/trace_changes.csv` |
+| Alibaba without load features, supplement S4 | `results/robustness.csv`, `results/all_instances.csv`, and for the second training `results/one_instance_retrained.csv`, `results/all_instances_retrained.csv` |
 
 `results/metrics.csv` holds all nine metrics of every predictor on every workload.
 
@@ -52,7 +54,7 @@ done
 - **Simulations, tables and statistics** are deterministic. Steps 4 to 8 give the stored values again, apart from floating-point rounding.
 - **Predictions from the trained models** in step 1 can differ slightly in the last digits between machines.
 - **Training** in steps 2 and 3 uses a fixed seed, but it is not always repeatable. The neural networks were trained on an Apple GPU, where the result of an LSTM also depends on the models trained before it in the same process. Another device or PyTorch version gives different models as well. We repeated two workloads. All 18 predictors of `Venus-06` came out identical. On Alibaba without load features, the tree models and CNNs came out identical and the models with LSTM layers did not.
-- **Effect of retraining.** On Alibaba without load features, the alignments with one instance per job are not stable. The stored values lie between 0.09 and 0.35, and after retraining they lie between 0.31 and 0.73. With all instances placed, the GPU-weighted score stays ahead of every other metric (0.83 stored, 0.86 retrained, next best 0.51 and 0.56).
+- **Effect of retraining.** On Alibaba without load features, the alignments with one instance per job are not stable. The stored values lie between 0.09 and 0.35, and after retraining they lie between 0.31 and 0.73. With all instances placed, the GPU-weighted score stays ahead of every other metric (0.83 stored, 0.86 retrained, next best 0.51 and 0.56). The values of the second training are stored in `results/one_instance_retrained.csv` and `results/all_instances_retrained.csv`. No script writes these two files again, because the second training itself is not repeatable.
 - **Hyperparameter search.** The search functions are in `src/tuning.py`, the search spaces in `configs/models.yaml` and the chosen values in `configs/hyperparameters.json`. The search was run on Alibaba only, and no script here repeats it.
 
 ## Names in the files
