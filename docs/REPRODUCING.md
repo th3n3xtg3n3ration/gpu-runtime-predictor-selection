@@ -17,9 +17,10 @@ The scripts are numbered in the order of the study. The output of every step is 
 | `07_all_instances.py` | Places every instance of the Alibaba jobs | `results/all_instances*.csv` |
 | `08_make_tables.py` | Writes the tables of the paper | `results/tables/` |
 | `09_make_figures.py` | Draws the figures of the paper | `results/figures/` |
+| `10_compare_traces.py` | Compares Alibaba with Helios, exploratory | `results/trace_*.csv` |
 | `check_simulator.py` | Compares the fast simulator with the original one, job by job | Screen only |
 
-Steps 4, 6 and 7 accept `--workers` to set the number of parallel processes. Step 3 is run once for each workload:
+Steps 4, 6, 7 and 10 accept `--workers` to set the number of parallel processes. Step 3 is run once for each workload:
 
 ```bash
 for cluster in Venus Uranus Saturn Earth; do
@@ -42,6 +43,7 @@ done
 | Supplement S1, hyperparameters | `configs/hyperparameters.json` |
 | Supplement S2, confirmation workloads under backlog | `results/confirmation_backlog.csv` |
 | Supplement S3, all instances placed | `results/all_instances.csv` |
+| Comparison of the two traces, supplement S5 | `results/trace_traits.csv`, `results/trace_changes.csv` |
 
 `results/metrics.csv` holds all nine metrics of every predictor on every workload.
 

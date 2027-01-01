@@ -4,10 +4,10 @@ import numpy as np
 from src.study import CLUSTERS, CONFIRMATION_MONTHS
 
 
-def grid(table, metric, column):
+def grid(table, metric, column, months=CONFIRMATION_MONTHS):
     """Values of one metric as an array of clusters by months."""
     t = table[table.metric == metric].set_index("workload")[column]
-    return np.array([[t[f"{c}-{m}"] for m in CONFIRMATION_MONTHS] for c in CLUSTERS])
+    return np.array([[t[f"{c}-{m}"] for m in months] for c in CLUSTERS])
 
 
 def bootstrap_mean(values, resamples=10000, seed=0):
