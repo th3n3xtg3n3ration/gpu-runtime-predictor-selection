@@ -18,6 +18,7 @@ This repository holds the code, predictions and results of the study
 
 > **How to Choose a Runtime Predictor for Shortest-Job-First Scheduling in GPU Clusters**
 > Hasan Uğur Çelebi and Onur Demir, Yeditepe University
+> ORCID of Hasan Uğur Çelebi: [0000-0002-7184-1160](https://orcid.org/0000-0002-7184-1160)
 > Manuscript in preparation, not yet published
 
 ## Overview
